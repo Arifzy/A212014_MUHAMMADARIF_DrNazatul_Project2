@@ -1,0 +1,11 @@
+package com.example.a212014_muhammadarif_drnazatul_project2.data
+
+import kotlinx.coroutines.flow.Flow
+
+class UserRepository(private val userDao: UserDao) {
+    val user: Flow<UserEntity?> = userDao.getUser()
+
+    suspend fun updateUser(user: UserEntity) {
+        userDao.insert(user)
+    }
+}

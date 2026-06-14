@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38137259038",
+    "project_id": "languageboostdata",
+    "storage_bucket": "languageboostdata.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38137259038:android:514fd5ba13c1d5d2fd7a0f",
+        "android_client_info": {
+          "package_name": "com.example.a212014_muhammadarif_drnazatul_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOwi0DMc6toMz6Fy61s40c1mDy5rhlbFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
