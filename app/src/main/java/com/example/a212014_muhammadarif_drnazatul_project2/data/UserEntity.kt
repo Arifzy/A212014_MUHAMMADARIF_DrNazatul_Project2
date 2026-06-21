@@ -9,8 +9,7 @@ data class UserEntity(
     val name: String,
     val timeGoal: String,
     val totalScore: Int,
-    val currentScore: Int = 0,
-    val steps: Int = 0,
     val energy: Int = 0,
-    val unlockedLevelsJson: String = "1"
+    val unlockedLevelsJson: String = "1",
+    val lastSetupDate: String = ""
 )

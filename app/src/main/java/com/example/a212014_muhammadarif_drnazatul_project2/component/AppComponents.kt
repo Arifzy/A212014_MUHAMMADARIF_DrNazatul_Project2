@@ -120,8 +120,8 @@ fun Menu(navController: NavController, modifier: Modifier = Modifier) {
             IconButton(onClick = { navController.navigate("leaderboard") }) {
                 Icon(imageVector = Icons.AutoMirrored.Filled.List, contentDescription = "Leaderboard", modifier = Modifier.size(30.dp), tint = MaterialTheme.colorScheme.primary)
             }
-            IconButton(onClick = { navController.navigate("steps") }) {
-                Icon(painterResource(id = R.drawable.setting), contentDescription = "Steps", modifier = Modifier.size(30.dp), tint = Color.Unspecified)
+            IconButton(onClick = { navController.navigate("translate") }) {
+                Icon(painterResource(id = R.drawable.camera), contentDescription = "Translate", modifier = Modifier.size(30.dp), tint = Color.Unspecified)
             }
         }
     }

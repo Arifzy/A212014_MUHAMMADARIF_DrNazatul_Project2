@@ -10,4 +10,10 @@ interface UserDao {
 
     @androidx.room.Query("SELECT * FROM user_table WHERE id = 0")
     fun getUser(): Flow<UserEntity?>
+
+    @androidx.room.Insert(onConflict = androidx.room.OnConflictStrategy.REPLACE)
+    suspend fun insertVocabulary(word: VocabularyEntity)
+
+    @androidx.room.Query("SELECT * FROM vocabulary_table ORDER BY timestamp DESC")
+    fun getAllVocabulary(): Flow<List<VocabularyEntity>>
 }

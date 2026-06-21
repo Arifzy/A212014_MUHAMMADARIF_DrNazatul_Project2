@@ -5,6 +5,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -86,18 +88,20 @@ fun AccountScreen(navController: NavController, viewModel: AppViewModel) {
             Spacer(modifier = Modifier.height(10.dp))
 
             Text(
-                text = "Current Score: ${userData.totalScore}",
-                style = MaterialTheme.typography.bodyLarge,
-                color = Color.Black
-            )
-
-            Spacer(modifier = Modifier.height(10.dp))
-
-            Text(
                 text = "Daily Goal: ${userData.timeGoal} Minutes",
                 style = MaterialTheme.typography.bodyLarge,
                 color = Color.Black
             )
+
+            Spacer(modifier = Modifier.height(30.dp))
+
+            Button(
+                onClick = { navController.navigate("vocabulary") },
+                modifier = Modifier.padding(horizontal = 24.dp).fillMaxWidth(),
+                shape = RoundedCornerShape(12.dp)
+            ) {
+                Text("View My Vocabulary 📚")
+            }
         }
 
         Menu(navController = navController, modifier = Modifier.align(Alignment.BottomCenter))
